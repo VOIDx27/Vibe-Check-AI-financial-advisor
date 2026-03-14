@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Check | AI Financial Sanity</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="background-glow pos-1"></div>
+    <div class="background-glow pos-2"></div>
+    <div class="background-glow pos-3"></div>
+    
+    <header>
+        <div class="logo">
+            <span class="logo-icon">🔥</span>
+            <span class="logo-text">FIN|VIBES</span>
+        </div>
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#">Alpha</a>
+            <a href="#" class="btn-primary-sm">Pro</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- New Trending / Discover Section -->
+        <section class="discover-section">
+            <h2 class="section-title">🚀 Skyrocket Radar <span>(What's trending now)</span></h2>
+            <div class="trending-grid" id="trending-grid">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+
+        <section class="hero">
+            <h1>Stop trading like a <span class="highlight-boomer">boomer</span>.</h1>
+            <p>Emotional bags are heavy. Give us your next trade and exactly *why* you're making it. We'll aggressively roast your logic and drop some actual alpha on your biases.</p>
+        </section>
+
+        <section class="app-card outline-glow">
+            <form id="analysis-form">
+                <label for="decision-input">What's the play? 💸</label>
+                <textarea id="decision-input" placeholder="e.g. YOLOing my rent money into $PEPE because TikTok told me it's going to the moon." required></textarea>
+                <button type="submit" class="btn-primary" id="submit-btn">
+                    <span class="btn-text">Vibe Check My Trade</span>
+                    <span class="loader hidden"></span>
+                </button>
+            </form>
+        </section>
+
+        <section id="results-container" class="results-container hidden">
+            <div class="results-header">
+                <h2>The Roast Is Ready <span class="status-indicator warning"></span></h2>
+                <p>Here's why you're probably about to get rekt.</p>
+            </div>
+            
+            <div class="dashboard-grid">
+                <!-- Charts -->
+                <div class="chart-card glass">
+                    <h3>Risk vs Hype Profile</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="radarChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card glass">
+                    <h3>FOMO Meter</h3>
+                    <div class="chart-wrapper gauge-wrapper">
+                        <canvas id="gaugeChart"></canvas>
+                        <div class="gauge-center">
+                            <span id="fomo-score">98</span>%
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="mt-4 mb-2">Detected Biases</h3>
+            <div class="bias-grid" id="bias-grid">
+                <!-- Bias cards injection -->
+            </div>
+
+            <div class="analysis-section glass">
+                <h3>The Reality Check 🛑</h3>
+                <p id="rational-analysis-text"></p>
+            </div>
+
+            <div class="advice-section glass alert-box">
+                <h3>Actual Advice (No Cap) 🧠</h3>
+                <p id="actionable-advice-text"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
